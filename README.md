@@ -1,9 +1,6 @@
-# GITHUB-BEGINNER-PRACTICE
-My first GitHub learning project
-## What I Learned Today
-- I created my first repository.
-- I created my first README file.
-- I learned about commits.
-## My Branch Practice
+# \## Learning with GitHub Desktop
 
-This change is made in new-branch.
+# 
+
+# I am now learning GitHub using Windows Desktop.
+
